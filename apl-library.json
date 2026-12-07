@@ -1,0 +1,20 @@
+{
+  "name": "quart_auth",
+  "package": "quart-auth",
+  "version": "1.0.0",
+  "title": "مكتبة quart_auth — مكتبة quart_auth للغة APL للغة APL",
+  "description": "مكتبة quart_auth للغة APL. كلمات عربية للغة APL تلف حزمة quart_auth.",
+  "entry": "quart_auth_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "quart-auth"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "quart_auth"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-quart_auth"
+}
